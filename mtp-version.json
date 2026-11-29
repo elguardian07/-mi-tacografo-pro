@@ -1,19 +1,11 @@
 {
-  "build": 29702,
-  "version": "2.9.7.2 A",
-  "file": "Mi_Tacografo_Pro_2_9_7_2_A_PRUEBA.html",
+  "build": 29703,
+  "version": "2.9.7.3 A",
+  "file": "Mi_Tacografo_Pro_2_9_7_3_A_PRUEBA.html",
   "history": [
-    {
-      "version": "2.9.7.2 A",
-      "notes": "Centro de actualizaciones"
-    },
-    {
-      "version": "2.9.7.1 A",
-      "notes": "Fotografía privada sincronizada"
-    },
-    {
-      "version": "2.9.7 A",
-      "notes": "Perfil privado sincronizado"
-    }
+    {"version":"2.9.7.3 A","notes":"Corrección de recuperación de contraseña"},
+    {"version":"2.9.7.2 A","notes":"Centro de actualizaciones"},
+    {"version":"2.9.7.1 A","notes":"Fotografía privada sincronizada"},
+    {"version":"2.9.7 A","notes":"Perfil privado sincronizado"}
   ]
 }
